@@ -1,0 +1,51 @@
+id_venta,fecha,producto,categoria,cantidad,precio_unitario
+V-1016,17/11/2026,Teclado Mecanico,Perifericos,5,280.00
+V-1042,2026.12.05,Escritorio Elevable,Mobiliario,5,1450.00
+V-1002,2026-11-16,Escritorio Elevable,Mobiliario,3,1450.00
+V-1012,22/11/2026,Monitor 27 UHD,Computo,4,1200.00
+V-1037,2026-11-14,Teclado Mecanico,Perifericos,,280.00
+V-1033,2026-11-15,Escritorio Elevable,Mobiliario,5,1450.00
+V-1019,2026-12-24,Silla Ergonomica,Mobiliario,3,850.00
+V-1029,2026-12-09,Teclado Mecanico,Perifericos,1,280.00
+V-1026,2026-12-11,Teclado Mecanico,Perifericos,4,280.00
+V-1046,2026-12-19,Mouse Inalambrico,Perifericos,1,120.00
+V-1023,2026-12-20,Escritorio Elevable,,2,1450.00
+V-1027,2026-11-24,Teclado Mecanico,Perifericos,2,280.00
+V-1013,2026-11-14,Teclado Mecanico,Perifericos,2,280.00
+V-1021,2026.11.13,Teclado Mecanico,Perifericos,5,280.00
+V-1003,2026-12-18,Monitor 27 UHD,Computo,2,1200.00
+V-1007,2026.12.09,Monitor 27 UHD,Computo,5,1200.00
+V-1020,26/12/2026,Escritorio Elevable,Mobiliario,5,1450.00
+V-1038,2026-11-14,Silla Ergonomica,Mobiliario,3,850.00
+V-1031,2026-11-11,Escritorio Elevable,Mobiliario,2,
+V-1032,18/11/2026,Mouse Inalambrico,Perifericos,4,120.00
+V-1045,2026-12-03,Monitor 27 UHD,Computo,2,1200.00
+V-1036,26/11/2026,Laptop Pro 14,Computo,3,3500.00
+V-1009,2026-11-27,Escritorio Elevable,,5,1450.00
+V-1040,10/11/2026,Escritorio Elevable,Mobiliario,4,1450.00
+V-1024,25/12/2026,Teclado Mecanico,Perifericos,1,280.00
+V-1035,2026.12.23,Laptop Pro 14,Computo,2,3500.00
+V-1015,2026-11-23,Mouse Inalambrico,Perifericos,1,120.00
+V-1006,2026-11-14,Laptop Pro 14,Computo,1,3500.00
+V-1014,2026.11.06,Teclado Mecanico,Perifericos,,280.00
+V-1011,2026-12-19,Teclado Mecanico,Perifericos,1,280.00
+V-1028,13/12/2026,Teclado Mecanico,Perifericos,2,280.00
+V-1022,2026-11-03,Escritorio Elevable,Mobiliario,1,1450.00
+V-1018,2026-11-06,Laptop Pro 14,Computo,4,3500.00
+V-1019,2026-12-24,Silla Ergonomica,Mobiliario,3,850.00
+V-1001,2026-11-02,Escritorio Elevable,Mobiliario,1,1450.00
+V-1017,2026-12-05,Laptop Pro 14,Computo,4,3500.00
+V-1034,2026-12-24,Escritorio Elevable,Mobiliario,3,1450.00
+V-1030,2026-12-05,Escritorio Elevable,Mobiliario,2,1450.00
+V-1043,2026-11-28,Teclado Mecanico,Perifericos,5,280.00
+V-1003,2026-12-18,Monitor 27 UHD,Computo,2,1200.00
+V-1025,2026-11-25,Monitor 27 UHD,Computo,1,1200.00
+V-1005,2026-11-03,Silla Ergonomica,Mobiliario,4,850.00
+V-1039,2026-11-26,Escritorio Elevable,Mobiliario,4,1450.00
+V-1028,13/12/2026,Teclado Mecanico,Perifericos,2,280.00
+V-1044,24/11/2026,Silla Ergonomica,Mobiliario,4,850.00
+V-1011,2026-12-19,Teclado Mecanico,Perifericos,1,280.00
+V-1041,2026-11-16,Teclado Mecanico,Perifericos,2,280.00
+V-1010,2026-12-08,Monitor 27 UHD,Computo,4,1200.00
+V-1008,13/11/2026,Laptop Pro 14,Computo,5,3500.00
+V-1004,06/11/2026,Laptop Pro 14,Computo,5,3500.00
